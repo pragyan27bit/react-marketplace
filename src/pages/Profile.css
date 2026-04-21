@@ -1,0 +1,23 @@
+.profile-page { max-width: 1100px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+.profile-header-card { display: flex; align-items: center; gap: 1.75rem; background: var(--card-bg); border: 1px solid var(--border); border-radius: 20px; padding: 2rem 2.5rem; margin-bottom: 2rem; }
+.profile-avatar-wrapper { position: relative; width: 96px; height: 96px; flex-shrink: 0; }
+.profile-avatar { width: 96px; height: 96px; border-radius: 20px; object-fit: cover; border: 3px solid var(--accent); }
+.avatar-edit-btn { position: absolute; bottom: -4px; right: -4px; width: 32px; height: 32px; border-radius: 10px; background: var(--accent); color: white; border: 2px solid var(--card-bg); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: transform 0.2s; }
+.avatar-edit-btn:hover { transform: scale(1.1); }
+.profile-info { flex: 1; }
+.profile-info h1 { font-size: 1.5rem; font-weight: 800; color: var(--text); margin: 0 0 0.25rem; }
+.profile-email { font-size: 0.85rem; color: var(--text-muted); margin: 0; }
+.name-display-row, .name-edit-row { display: flex; align-items: center; gap: 0.75rem; }
+.name-edit-input { padding: 0.45rem 0.75rem; border-radius: 8px; border: 1.5px solid var(--accent); background: var(--input-bg); color: var(--text); font-size: 1rem; font-weight: 600; }
+.btn-sm-primary { display: flex; align-items: center; gap: 0.3rem; padding: 0.35rem 0.75rem; background: var(--accent); color: white; border: none; border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+.btn-sm-secondary { padding: 0.35rem 0.75rem; background: var(--surface); color: var(--text-secondary); border: 1px solid var(--border); border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer; }
+.profile-tabs { display: flex; gap: 0.5rem; margin-bottom: 2rem; border-bottom: 1px solid var(--border); padding-bottom: 0; }
+.profile-tab { display: flex; align-items: center; gap: 0.4rem; padding: 0.75rem 1.25rem; background: none; border: none; border-bottom: 2px solid transparent; color: var(--text-secondary); font-size: 0.875rem; font-weight: 600; cursor: pointer; transition: all 0.2s; }
+.profile-tab:hover { color: var(--accent); }
+.profile-tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+.profile-tab-content { min-height: 200px; }
+@media (max-width: 640px) {
+  .profile-header-card { flex-direction: column; text-align: center; padding: 1.5rem; }
+  .name-display-row, .name-edit-row { justify-content: center; }
+  .profile-tabs { overflow-x: auto; }
+}

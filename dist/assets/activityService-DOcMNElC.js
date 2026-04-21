@@ -1,0 +1,1 @@
+import{B as e,C as t,F as n,H as r,M as i,N as a,P as o,k as s,z as c}from"./useAuth-dkVOA52w.js";var l=`activityLogs`,u=async(n,i,a,o=null)=>{await s(e(t,l),{userId:n,actionType:i,details:a,productId:o,timestamp:r()})},d=async(r,s=20)=>(await i(n(e(t,l),c(`userId`,`==`,r),o(`timestamp`,`desc`),a(s)))).docs.map(e=>({id:e.id,...e.data()}));export{u as n,d as t};
